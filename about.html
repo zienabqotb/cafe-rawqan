@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="رَوقان — قهوتك المفضلة ومكانك الهادي.">
+<title>عن المكان | رَوقان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="logo-mark">☕</span> رَوقان</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="links" id="navLinks">
+      <a href="index.html">الرئيسية</a><a href="menu.html">المنيو</a>
+      <a href="about.html">عن المكان</a><a href="contact.html">زورنا</a>
+    </nav>
+    <a class="nav-cta" href="menu.html">اكتشف المنيو <span>←</span></a>
+  </div>
+</header><main><section class="section about"><div class="container about-grid">
+<div class="about-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85" alt="ديكور داخلي دافئ لكافيه"></div>
+<div><div class="eyebrow"><i></i> OUR STORY</div><h2>مكانك الصغير<br>للحظات الكبيرة</h2>
+<p>بدأت حكاية رَوقان من فكرة بسيطة: إن كل واحد يستحق مكان يهدى فيه شوية. عشان كده اهتمينا بالقهوة، بالتفاصيل، وبالإحساس اللي يفضل معاك حتى بعد ما تمشي.</p>
+<a class="btn" href="contact.html">مستنيينك تنورنا ←</a></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><small>OUR PROMISE</small><h2>قهوة معمولة بحب</h2><p>بنختار مكوناتنا بعناية ونهتم بكل تفصيلة في تجربتك.</p></div></div></section></main><footer><div class="container footer-inner"><a class="logo" href="index.html"><span class="logo-mark">☕</span> رَوقان</a><span>© 2026 رَوقان كافيه — اتعمل بحب وقهوة.</span><span>خليك رايق ✦</span></div></footer>
+<script>
+const menuToggle=document.getElementById('menuToggle');
+const navLinks=document.getElementById('navLinks');
+menuToggle.addEventListener('click',()=>{
+ const isOpen=navLinks.classList.toggle('open');
+ menuToggle.setAttribute('aria-expanded',String(isOpen));
+ menuToggle.textContent=isOpen?'✕':'☰';
+});
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+ navLinks.classList.remove('open');
+ menuToggle.setAttribute('aria-expanded','false');
+ menuToggle.textContent='☰';
+}));
+</script></body></html>

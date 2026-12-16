@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="رَوقان — قهوتك المفضلة ومكانك الهادي.">
+<title>الرئيسية | رَوقان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="logo-mark">☕</span> رَوقان</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="links" id="navLinks">
+      <a href="index.html">الرئيسية</a><a href="menu.html">المنيو</a>
+      <a href="about.html">عن المكان</a><a href="contact.html">زورنا</a>
+    </nav>
+    <a class="nav-cta" href="menu.html">اكتشف المنيو <span>←</span></a>
+  </div>
+</header><main>
+<section class="hero" id="home"><div class="container hero-grid">
+<div><div class="eyebrow"><i></i> قهوتك.. على مزاجك</div>
+<h1>خدلك break<br>وفُكّها <span>رَوقان</span></h1>
+<p class="hero-copy">مش مجرد فنجان قهوة.. دي لحظتك اللي بتفصل فيها عن الدوشة، وتستمتع بطعم معمول بحب وجوّ يخليك ترجع تاني.</p>
+<div class="hero-actions"><a class="btn" href="menu.html">شوف المنيو ←</a><a class="text-link" href="about.html">حكاية رَوقان</a></div></div>
+<div class="hero-photo"><span class="bean">✳</span><img loading="eager" fetchpriority="high" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1100&q=85" alt="فنجان قهوة على طاولة كافيه"><div class="floating-note"><strong>100% ☕</strong> بن مختار بعناية</div></div>
+</div></section>
+<section class="section features"><div class="container"><div class="section-head"><small>THE RAWWAQAN MOOD</small><h2>كل تفصيلة معمولة عشانك</h2><p>من أول ريحة البن لحد آخر رشفة.</p></div>
+<div class="feature-grid">
+<article class="feature"><div class="feature-icon">☕</div><h3>قهوة مظبوطة</h3><p>حبوب قهوة مختارة وتحضير باهتمام في كل مرة.</p></article>
+<article class="feature"><div class="feature-icon">🪴</div><h3>مكان يروّق</h3><p>قعدة مريحة، تفاصيل دافية، ومزيكا على الهادي.</p></article>
+<article class="feature"><div class="feature-icon">🥐</div><h3>حاجة حلوة معاها</h3><p>مخبوزات وحلويات طازة تكمل لحظتك الحلوة.</p></article>
+</div></div></section>
+<section class="section"><div class="container"><div class="section-head"><small>OUR MENU</small><h2>اختار مزاجك النهارده</h2><p>ترشيحاتنا اللي بنحبها.</p></div>
+<div class="menu-grid">
+<article class="dish"><img loading="lazy" src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=85" alt="كابتشينو"><div class="dish-info"><div class="dish-top"><h3>كابتشينو</h3><span class="price">85 ج.م</span></div><p>إسبريسو غني مع رغوة لبن ناعمة.</p></div></article>
+<article class="dish"><img loading="lazy" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="آيس لاتيه"><div class="dish-info"><div class="dish-top"><h3>آيس لاتيه</h3><span class="price">95 ج.م</span></div><p>قهوة باردة ولبن وتلج.</p></div></article>
+<article class="dish"><img loading="lazy" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=85" alt="أمريكانو"><div class="dish-info"><div class="dish-top"><h3>أمريكانو</h3><span class="price">70 ج.م</span></div><p>لعشاق طعم القهوة الأصلي.</p></div></article>
+</div><p style="text-align:center;margin-top:28px"><a class="btn" href="menu.html">شوف المنيو كامل</a></p></div></section></main><footer><div class="container footer-inner"><a class="logo" href="index.html"><span class="logo-mark">☕</span> رَوقان</a><span>© 2026 رَوقان كافيه — اتعمل بحب وقهوة.</span><span>خليك رايق ✦</span></div></footer>
+<script>
+const menuToggle=document.getElementById('menuToggle');
+const navLinks=document.getElementById('navLinks');
+menuToggle.addEventListener('click',()=>{
+ const isOpen=navLinks.classList.toggle('open');
+ menuToggle.setAttribute('aria-expanded',String(isOpen));
+ menuToggle.textContent=isOpen?'✕':'☰';
+});
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+ navLinks.classList.remove('open');
+ menuToggle.setAttribute('aria-expanded','false');
+ menuToggle.textContent='☰';
+}));
+</script></body></html>
